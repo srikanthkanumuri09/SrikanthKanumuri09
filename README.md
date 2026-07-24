@@ -1,71 +1,164 @@
 <h1 align="center">Hi 👋, I'm Srikanth Kanumuri</h1>
 
 <h3 align="center">
-AI & Machine Learning Enthusiast | Python Developer | Generative AI Learner
+🚀 AI & Machine Learning Enthusiast | Python Developer | Generative AI Learner
 </h3>
 
+<p align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Poppins&size=25&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=Artificial+Intelligence;Machine+Learning;Deep+Learning;Generative+AI;Python+Developer;Always+Learning+New+Technologies" />
+</p>
+
 ---
 
-## 👨‍💻 About Me
+# 💫 About Me
 
-- 🎓 Passionate about Artificial Intelligence & Machine Learning
-- 💻 Skilled in Python and Machine Learning
-- 🌱 Currently learning Deep Learning and Generative AI
-- 🚀 Interested in solving real-world problems using AI
+- 🎓 AI & Machine Learning Enthusiast
+- 💻 Python Developer
+- 🌱 Currently learning **Deep Learning & Generative AI**
 - 🎯 Goal: Become an AI Engineer
+- 🚀 Passionate about solving real-world problems using AI
 
 ---
 
-## 🛠️ Skills
+# 🌐 Connect with Me
 
-### Programming
-- Python
-- SQL
+<p align="left">
 
-### Machine Learning
-- Scikit-learn
-- Pandas
-- NumPy
-- Matplotlib
-- Librosa
+<a href="https://github.com/SrikanthKanumuri09">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github">
+</a>
 
-### AI
-- Machine Learning
-- Deep Learning
-- Prompt Engineering
-- Generative AI
+<a href="YOUR_LINKEDIN_URL">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin">
+</a>
 
-### Web
-- Streamlit
+</p>
 
 ---
 
-## 🚀 Featured Project
+# 💻 Languages & Tools
 
-### 🎙️ Speech Emotion Recognition
+<p>
 
-A Machine Learning project that predicts emotions from speech using SVM and Librosa.
+<img src="https://skillicons.dev/icons?i=python,java,git,github,vscode,html,css,js,react,streamlit,mysql"/>
 
-🔗 Project Repository:
+</p>
+
+---
+
+# 🤖 AI & ML
+
+<p>
+
+<img src="https://img.shields.io/badge/Machine%20Learning-blue?style=for-the-badge">
+
+<img src="https://img.shields.io/badge/Deep%20Learning-red?style=for-the-badge">
+
+<img src="https://img.shields.io/badge/Generative%20AI-purple?style=for-the-badge">
+
+<img src="https://img.shields.io/badge/Prompt%20Engineering-orange?style=for-the-badge">
+
+</p>
+
+---
+
+# 🚀 Featured Project
+
+## 🎙️ Speech Emotion Recognition using Machine Learning
+
+### Features
+
+- 🎤 Audio Emotion Detection
+- 🤖 Support Vector Machine (SVM)
+- 📊 Confidence Score
+- 📈 Interactive Plotly Charts
+- 🌐 Streamlit Web Application
+
+### Technologies
+
+Python • Streamlit • Librosa • Scikit-learn • Pandas • NumPy
+
+🔗 Repository:
 
 https://github.com/SrikanthKanumuri09/Speech-Emotion-Recognition
 
 ---
 
-## 📚 Currently Learning
+# 📈 GitHub Stats
 
+<p align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=SrikanthKanumuri09&show_icons=true&theme=tokyonight"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SrikanthKanumuri09&layout=compact&theme=tokyonight"/>
+
+</p>
+
+---
+
+# 🔥 GitHub Streak
+
+<p align="center">
+
+<img src="https://streak-stats.demolab.com?user=SrikanthKanumuri09&theme=tokyonight"/>
+
+</p>
+
+---
+
+# 🏆 GitHub Trophies
+
+<p align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=SrikanthKanumuri09&theme=tokyonight&row=2&column=4"/>
+
+</p>
+
+---
+
+# 📊 Contribution Graph
+
+<p align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=SrikanthKanumuri09&theme=tokyo-night"/>
+
+</p>
+
+---
+
+# 🏅 Certifications
+
+- AI & Machine Learning Internship
+- Prompt Engineering
 - Deep Learning
+- Python Programming
+
+---
+
+# 📚 Currently Learning
+
 - Large Language Models (LLMs)
-- Generative AI
-- Computer Vision
+
+- RAG
+
+- LangChain
+
+- Hugging Face
+
+- Transformers
+
+- AI Agents
 
 ---
 
-## 📫 Connect with Me
+# 💡 Quote
 
-- GitHub: https://github.com/SrikanthKanumuri09
-- LinkedIn: *(Add your LinkedIn profile URL here)*
+> **"The future belongs to those who learn AI today."**
 
 ---
 
-⭐ Thank you for visiting my profile!
+<p align="center">
+
+⭐ Thanks for visiting my profile ⭐
+
+</p>
