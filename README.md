@@ -1,16 +1,71 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Srikanth Kanumuri</h1>
 
-<!--
-**srikanthkanumuri09/SrikanthKanumuri09** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">
+AI & Machine Learning Enthusiast | Python Developer | Generative AI Learner
+</h3>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👨‍💻 About Me
+
+- 🎓 Passionate about Artificial Intelligence & Machine Learning
+- 💻 Skilled in Python and Machine Learning
+- 🌱 Currently learning Deep Learning and Generative AI
+- 🚀 Interested in solving real-world problems using AI
+- 🎯 Goal: Become an AI Engineer
+
+---
+
+## 🛠️ Skills
+
+### Programming
+- Python
+- SQL
+
+### Machine Learning
+- Scikit-learn
+- Pandas
+- NumPy
+- Matplotlib
+- Librosa
+
+### AI
+- Machine Learning
+- Deep Learning
+- Prompt Engineering
+- Generative AI
+
+### Web
+- Streamlit
+
+---
+
+## 🚀 Featured Project
+
+### 🎙️ Speech Emotion Recognition
+
+A Machine Learning project that predicts emotions from speech using SVM and Librosa.
+
+🔗 Project Repository:
+
+https://github.com/SrikanthKanumuri09/Speech-Emotion-Recognition
+
+---
+
+## 📚 Currently Learning
+
+- Deep Learning
+- Large Language Models (LLMs)
+- Generative AI
+- Computer Vision
+
+---
+
+## 📫 Connect with Me
+
+- GitHub: https://github.com/SrikanthKanumuri09
+- LinkedIn: *(Add your LinkedIn profile URL here)*
+
+---
+
+⭐ Thank you for visiting my profile!
